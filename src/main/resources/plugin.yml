@@ -1,0 +1,15 @@
+name: BossDropCrafting
+version: ${version}
+main: com.modforge.bossdrop.BossDropCraftingPlugin
+api-version: "1.21"
+author: ModForge
+description: Boss material drops and craftable cores for OP ModForge weapons.
+commands:
+  bossdrop:
+    description: Gives boss materials or summons a test boss.
+    usage: /bossdrop <give|summon|list>
+    permission: bossdrop.use
+permissions:
+  bossdrop.use:
+    description: Allows using BossDrop Crafting commands.
+    default: op
